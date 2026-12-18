@@ -2,7 +2,7 @@
 # Based on https://docs.docker.com/language/nodejs/build-images/
 
 ARG BUILDER=cgr.dev/chainguard/node:latest-dev
-ARG BASE=cgr.dev/chainguard/node:latest
+ARG BASE=cgr.dev/chainguard/node:latest@sha256:0bcd60beb93f4427c29cf3a669743caf58490e98ded4380c33c09f092734a6ab
 
 FROM ${BUILDER} AS builder
 WORKDIR /build-stage
